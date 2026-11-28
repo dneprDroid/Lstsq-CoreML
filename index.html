@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Example · Image & Text</title>
+  <!-- Simple, clean styling with a modern look -->
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: #f9fafc;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 1.5rem;
+      line-height: 1.5;
+      color: #1e293b;
+    }
+
+    .card {
+      max-width: 860px;
+      width: 100%;
+      background: #ffffff;
+      border-radius: 2rem;
+      box-shadow: 0 20px 35px -8px rgba(0, 0, 0, 0.15), 0 10px 15px -6px rgba(0, 0, 0, 0.05);
+      overflow: hidden;
+      transition: transform 0.2s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.01);
+    }
+
+    /* Image container: fixed aspect ratio for consistency */
+    .image-container {
+      width: 100%;
+      aspect-ratio: 16 / 7;
+      background: #e2e8f0;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .image-container img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover .image-container img {
+      transform: scale(1.02);
+    }
+
+    /* text content area */
+    .content {
+      padding: 2rem 2.2rem 2.5rem;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.75rem;
+      color: #0f172a;
+      line-height: 1.2;
+    }
+
+    .subhead {
+      font-size: 1rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #3b82f6;
+      margin-bottom: 0.5rem;
+    }
+
+    .description {
+      font-size: 1.1rem;
+      color: #334155;
+      margin-bottom: 1.8rem;
+      border-left: 4px solid #3b82f6;
+      padding-left: 1.25rem;
+      background: #f8fafc;
+      border-radius: 0 12px 12px 0;
+      padding: 1rem 1rem 1rem 1.5rem;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+      font-size: 0.95rem;
+      color: #64748b;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 1.25rem;
+    }
+
+    .meta span {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .meta i {
+      font-style: normal;
+      font-size: 1.1rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #3b82f6;
+      color: white;
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 0.75rem 2rem;
+      border-radius: 40px;
+      text-decoration: none;
+      border: none;
+      cursor: default;
+      transition: background 0.2s, box-shadow 0.2s;
+      box-shadow: 0 4px 10px -2px rgba(59, 130, 246, 0.3);
+      letter-spacing: 0.3px;
+    }
+
+    .btn:hover {
+      background: #2563eb;
+      box-shadow: 0 8px 18px -4px rgba(37, 99, 235, 0.4);
+    }
+
+    /* small screens */
+    @media (max-width: 550px) {
+      .content {
+        padding: 1.5rem;
+      }
+      h1 {
+        font-size: 1.7rem;
+      }
+      .description {
+        font-size: 1rem;
+      }
+      .image-container {
+        aspect-ratio: 16 / 9;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <!-- Image section: using a high-quality Unsplash photo -->
+    <div class="image-container">
+      <img 
+        src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&h=525&fit=crop&auto=format" 
+        alt="Mountain landscape with a calm lake and golden light"
+        loading="lazy"
+      >
+    </div>
+
+    <!-- Text content -->
+    <div class="content">
+      <div class="subhead">Featured story</div>
+      <h1>Beyond the peaks: a quiet morning by the lake</h1>
+      
+      <p class="description">
+        The first light touched the water like liquid gold. Mountains stood still, 
+        reflected perfectly on the surface — a moment of pure stillness before the 
+        world woke up.
+      </p>
+
+      <div class="meta">
+        <span><i>📸</i> Unsplash</span>
+        <span><i>📅</i> June 12, 2025</span>
+        <span><i>⏱️</i> 3 min read</span>
+      </div>
+
+      <!-- fake button (example only) -->
+      <span class="btn">Read the full story →</span>
+    </div>
+  </div>
+</body>
+</html>
