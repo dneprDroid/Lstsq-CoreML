@@ -1,123 +1,236 @@
-Privacy Policy
-Last Updated: 29 November 2026
-This Privacy Policy aims to help you understand what personal information Animbrush uses in order to provide its functionality, and how you can update and delete your information.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy · Animbrush</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-Definitions
-Animbrush
-The "Animbrush" App, which this Privacy Policy applies to.
+        body {
+            background: #f9fafc;
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            line-height: 1.6;
+            color: #1e293b;
+            padding: 2rem 1rem;
+            display: flex;
+            justify-content: center;
+        }
 
-Website
-The animbrush.com website and all pages under the animbrush.com domain.
+        .policy-container {
+            max-width: 860px;
+            width: 100%;
+            background: #ffffff;
+            border-radius: 24px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+            padding: 2.5rem 2.2rem;
+            border: 1px solid #e9eef3;
+        }
 
-Personal Data
-Personal Data means data about a living individual who can be identified from those data (or from those and other information either in our possession or likely to come into our possession). This can for example be a name or an e-mail address or IP address.
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            color: #0f172a;
+            margin-bottom: 0.3rem;
+            line-height: 1.2;
+        }
 
-Device
-The hardware you have installed Animbrush onto (i.e. your device).
+        .last-updated {
+            font-size: 0.95rem;
+            color: #5f6c80;
+            margin-bottom: 2rem;
+            padding-bottom: 1.2rem;
+            border-bottom: 1px solid #e2e8f0;
+        }
 
-Data Collection and Use
-We do not collect, process or share any Personal Data from your usage of Animbrush.
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            color: #0f172a;
+            margin: 2rem 0 1rem 0;
+            padding-bottom: 0.3rem;
+            border-bottom: 1px solid #eef2f6;
+        }
 
-We also do not collect, process or share any Personal Data from your usage of the Website, other than the necessary data that is processed by our web hosting and e-mail hosting providers in order to ensure the availability, security and functionality of the Website. You can find more information on this under the "Hosting" section of this policy.
+        h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #1e293b;
+            margin: 1.6rem 0 0.6rem 0;
+        }
 
-Request by e-mail
-If you contact us by e-mail (support@animbrush.com), your request and any personal data you have chosen to include in your request will be stored and processed by us for the purpose of processing your request.
+        p {
+            margin-bottom: 1.1rem;
+            font-size: 1rem;
+            color: #1e293b;
+        }
 
-The data is processed on the basis of Art. 6(1)(f) GDPR on the basis of our legitimate interest in the effective handling of inquiries submitted to us. Your e-mail address is for example used in order to contact you for potential follow-up questions regarding a technical issue that you have encountered in Animbrush or in order to notify you of the addition of features that you had previously requested via e-mail. The data will not be used to contact you for reasons that are unrelated to your inquiries.
+        .small-note {
+            background: #f1f5f9;
+            padding: 1.2rem 1.4rem;
+            border-radius: 12px;
+            margin: 1.4rem 0;
+            border-left: 4px solid #3b82f6;
+            font-size: 0.98rem;
+        }
 
-The data you send us is not passed on without your consent.
+        .small-note p:last-child {
+            margin-bottom: 0;
+        }
 
-The data is stored until you request us to delete it, revoke your consent to the storage or until the purpose for the data storage lapses. That applies unless we have other legally permissible reasons for storing your Personal Data such as statutory retention periods, in which case the deletion of your data will take place once such retention periods have expired.
+        a {
+            color: #2563eb;
+            text-decoration: none;
+            word-break: break-word;
+        }
 
-Beta Testing
-If you submit the Animbrush Beta testing form, the data you provide in the form will be stored and processed by us for the purpose of selecting beta testers and sending out beta test invites. The data is processed on the basis of Art. 6(1)(f) GDPR on the basis of our legitimate interest in selecting beta testers for Animbrush.
+        a:hover {
+            text-decoration: underline;
+        }
 
-The data will not be used for any other purposes.
+        ul {
+            margin: 0.8rem 0 1.2rem 1.6rem;
+        }
 
-The data is stored until you request us to delete it, revoke your consent to the storage or until the purpose for the data storage lapses.
+        li {
+            margin-bottom: 0.5rem;
+            font-size: 1rem;
+        }
 
-If you are selected as a beta tester, the name and e-mail address you provided in the form will be shared with Apple Inc. in order to send you a beta test invite via TestFlight. Please refer to Apple's TestFlight Privacy Policy for all the information on how Apple processes your data when you perform beta testing via TestFlight.
+        .contact-email {
+            background: #f1f5f9;
+            display: inline-block;
+            padding: 0.5rem 1.2rem;
+            border-radius: 40px;
+            font-weight: 500;
+            margin-top: 0.4rem;
+        }
 
-Please note that submitting the beta testing form and participating in beta testing is voluntary and fully optional.
+        hr {
+            border: none;
+            border-top: 1px solid #e2e8f0;
+            margin: 2rem 0 1.5rem 0;
+        }
 
-Hosting
-GitHub
-We host our Website with GitHub on the basis of Art. 6(1)(f) GDPR. We have a legitimate interest in the reliability, availability and security of our Website.
+        @media (max-width: 600px) {
+            .policy-container {
+                padding: 1.8rem 1.3rem;
+            }
+            h1 {
+                font-size: 1.9rem;
+            }
+            h2 {
+                font-size: 1.35rem;
+            }
+            h3 {
+                font-size: 1.15rem;
+            }
+            body {
+                padding: 1rem 0.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="policy-container">
+        <h1>Privacy Policy</h1>
+        <div class="last-updated">Last Updated: 29 November 2026</div>
 
-The provider is GitHub, Inc. 88 Colin P. Kelly Jr. St. San Francisco, CA 94107, United States (in the following referred to as GitHub).
+        <p>This Privacy Policy aims to help you understand what personal information Animbrush uses in order to provide its functionality, and how you can update and delete your information.</p>
 
-For details regarding GitHub's privacy policy, please refer to the following link:
-https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement
+        <h2>Definitions</h2>
+        <h3>Animbrush</h3>
+        <p>The "Animbrush" App, which this Privacy Policy applies to.</p>
 
-You can find the data processing agreement (DPA) that we have concluded with GitHub here:
-https://github.com/customer-terms/github-data-protection-agreement
+        <h3>Website</h3>
+        <p>The animbrush.com website and all pages under the animbrush.com domain.</p>
 
-This contract mandates that the processing of Personal Data of visitors to our Website is in compliance with the GDPR.
+        <h3>Personal Data</h3>
+        <p>Personal Data means data about a living individual who can be identified from those data (or from those and other information either in our possession or likely to come into our possession). This can for example be a name or an e-mail address or IP address.</p>
 
-Google Workspace
-We use Google Workspace as the e-mail hosting service for the support@animbrush.com e-mail address and other e-mail addresses of the animbrush.com domain on the basis of Art. 6(1)(f) GDPR. We have a legitimate interest in the reliability and availability of our contact e-mail address and the security of all data shared via this address.
+        <h3>Device</h3>
+        <p>The hardware you have installed Animbrush onto (i.e. your iPhone).</p>
 
-Google Services such as Google Forms and Google Drive are used as part of Google Workspace to process and store the beta testing applications that are submitted via the Animbrush Beta testing form.
+        <h2>Data Collection and Use</h2>
+        <p>We do not collect, process or share any Personal Data from your usage of Animbrush.</p>
+        <p>We also do not collect, process or share any Personal Data from your usage of the Website, other than the necessary data that is processed by our web hosting and e-mail hosting providers in order to ensure the availability, security and functionality of the Website. You can find more information on this under the "Hosting" section of this policy.</p>
 
-The provider is Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland (in the following referred to as Google Workspace).
+        <h3>Request by e-mail</h3>
+        <p>If you contact us by e-mail (support@animbrush.com), your request and any personal data you have chosen to include in your request will be stored and processed by us for the purpose of processing your request.</p>
+        <p>The data is processed on the basis of Art. 6(1)(f) GDPR on the basis of our legitimate interest in the effective handling of inquiries submitted to us. Your e-mail address is for example used in order to contact you for potential follow-up questions regarding a technical issue that you have encountered in Animbrush or in order to notify you of the addition of features that you had previously requested via e-mail. The data will not be used to contact you for reasons that are unrelated to your inquiries.</p>
+        <p>The data you send us is not passed on without your consent.</p>
+        <p>The data is stored until you request us to delete it, revoke your consent to the storage or until the purpose for the data storage lapses. That applies unless we have other legally permissible reasons for storing your Personal Data such as statutory retention periods, in which case the deletion of your data will take place once such retention periods have expired.</p>
 
-For details regarding the privacy policy of Google Workspace, please refer to the following link:
-https://policies.google.com/privacy
+        <h3>Beta Testing</h3>
+        <p>If you submit the Animbrush Beta testing form, the data you provide in the form will be stored and processed by us for the purpose of selecting beta testers and sending out beta test invites. The data is processed on the basis of Art. 6(1)(f) GDPR on the basis of our legitimate interest in selecting beta testers for Animbrush.</p>
+        <p>The data will not be used for any other purposes.</p>
+        <p>The data is stored until you request us to delete it, revoke your consent to the storage or until the purpose for the data storage lapses.</p>
+        <p>If you are selected as a beta tester, the name and e-mail address you provided in the form will be shared with Apple Inc. in order to send you a beta test invite via TestFlight. Please refer to Apple's TestFlight Privacy Policy for all the information on how Apple processes your data when you perform beta testing via TestFlight.</p>
+        <p>Please note that submitting the beta testing form and participating in beta testing is voluntary and fully optional.</p>
 
-You can find the data processing agreement (DPA) that we have concluded with Google Workspace here:
-https://cloud.google.com/terms/data-processing-addendum/
+        <h2>Hosting</h2>
+        <h3>GitHub</h3>
+        <p>We host our Website with GitHub on the basis of Art. 6(1)(f) GDPR. We have a legitimate interest in the reliability, availability and security of our Website.</p>
+        <p>The provider is GitHub, Inc. 88 Colin P. Kelly Jr. St. San Francisco, CA 94107, United States (in the following referred to as GitHub).</p>
+        <p>For details regarding GitHub's privacy policy, please refer to the following link:<br>
+        <a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement" target="_blank" rel="noopener">https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement</a></p>
+        <p>You can find the data processing agreement (DPA) that we have concluded with GitHub here:<br>
+        <a href="https://github.com/customer-terms/github-data-protection-agreement" target="_blank" rel="noopener">https://github.com/customer-terms/github-data-protection-agreement</a></p>
+        <p>This contract mandates that the processing of Personal Data of visitors to our Website is in compliance with the GDPR.</p>
 
-This contract mandates that the processing of Personal Data of anyone who contacts us via e-mail is in compliance with the GDPR.
+        <h3>Google Workspace</h3>
+        <p>We use Google Workspace as the e-mail hosting service for the support@animbrush.com e-mail address and other e-mail addresses of the animbrush.com domain on the basis of Art. 6(1)(f) GDPR. We have a legitimate interest in the reliability and availability of our contact e-mail address and the security of all data shared via this address.</p>
+        <p>Google Services such as Google Forms and Google Drive are used as part of Google Workspace to process and store the beta testing applications that are submitted via the Animbrush Beta testing form.</p>
+        <p>The provider is Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland (in the following referred to as Google Workspace).</p>
+        <p>For details regarding the privacy policy of Google Workspace, please refer to the following link:<br>
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></p>
+        <p>You can find the data processing agreement (DPA) that we have concluded with Google Workspace here:<br>
+        <a href="https://cloud.google.com/terms/data-processing-addendum/" target="_blank" rel="noopener">https://cloud.google.com/terms/data-processing-addendum/</a></p>
+        <p>This contract mandates that the processing of Personal Data of anyone who contacts us via e-mail is in compliance with the GDPR.</p>
 
-Transfer of Data
-Animbrush does not transfer any Personal Data from the Device to any other location.
+        <h2>Transfer of Data</h2>
+        <p>Animbrush does not transfer any Personal Data from the Device to any other location.</p>
 
-Security of Data
-The security of your data is very important to us, which is why Animbrush only uses the minimal amount of data required to provide its functionalities and does neither collect nor share any Personal Data of its users. The same applies to the Website.
+        <h2>Security of Data</h2>
+        <p>The security of your data is very important to us, which is why Animbrush only uses the minimal amount of data required to provide its functionalities and does neither collect nor share any Personal Data of its users. The same applies to the Website.</p>
+        <p>Personal Data collected (e.g. through inquiries you send us via our contact e-mail address) is treated as confidential information and in compliance with the General Data Protection Regulation as mentioned above (see "Request by e-mail" section).</p>
 
-Personal Data collected (e.g. through inquiries you send us via our contact e-mail address) is treated as confidential information and in compliance with the General Data Protection Regulation as mentioned above (see "Request by e-mail" section).
+        <h2>Your Data Protection Rights Under General Data Protection Regulation (GDPR)</h2>
+        <p>If you are a resident of the European Economic Area (EEA), you have certain data protection rights. If you want to be informed about, correct, amend, delete or limit the use of your Personal Data, please contact us.</p>
+        <p>In certain circumstances, you have the following data protection rights:</p>
+        <ul>
+            <li><strong>The right to access, update or to delete the information we have on you.</strong> If you are unsure about this point, please contact us. We do not collect any personal information when you use Animbrush.</li>
+            <li><strong>The right of rectification.</strong> You have the right to have your information rectified if that information is inaccurate or incomplete.</li>
+            <li><strong>The right to object.</strong> You have the right to object to the processing of your Personal Data.</li>
+            <li><strong>The right of restriction.</strong> You have the right to request that the processing of your personal information is restricted.</li>
+            <li><strong>The right to data portability.</strong> You have the right to be provided with a copy of personal information we have on you in a structured, machine-readable and commonly used format.</li>
+            <li><strong>The right to withdraw consent.</strong> You have the right to withdraw your consent at any time.</li>
+        </ul>
 
-Your Data Protection Rights Under General Data Protection Regulation (GDPR)
-If you are a resident of the European Economic Area (EEA), you have certain data protection rights. If you want to be informed about, correct, amend, delete or limit the use of your Personal Data, please contact us.
+        <h2>Service Providers</h2>
+        <h3>Apple</h3>
+        <p>Apple might collect data while you are using Animbrush on your Apple device. You can find more details on that in their Privacy Policy.</p>
 
-In certain circumstances, you have the following data protection rights:
+        <h3>GitHub</h3>
+        <p>Animbrush Discussions, which is the public forum for user feedback and discussions, is hosted on GitHub. Please refer to GitHub's Privacy Policy if you wish to participate in that forum.</p>
 
-The right to access, update or to delete the information we have on you
-If you are unsure about this point, please contact us. We do not collect any personal information when you use Animbrush.
+        <h2>Links to Other Sites</h2>
+        <p>Animbrush may contain links to the official Animbrush Website. If you click on any of these links, you will be redirected to the Website.</p>
+        <p>The Website may also contain links that redirect to sites that are not under the animbrush.com domain. We do not take responsibility for the data processing and collection practices of such third-party websites. Please refer to the privacy policies of those third-party websites for more information.</p>
 
-The right of rectification
-You have the right to have your information rectified if that information is inaccurate or incomplete.
+        <h2>Changes to this Privacy Policy</h2>
+        <p>We may update this Privacy Policy from time to time. We will notify you of any changes by updating the "Last Updated" date at the top of this Privacy Policy.</p>
+        <p>You should periodically check for changes to this Privacy Policy.</p>
 
-The right to object
-You have the right to object to the processing of your Personal Data.
-
-The right of restriction
-You have the right to request that the processing of your personal information is restricted.
-
-The right to data portability
-You have the right to be provided with a copy of personal information we have on you in a structured, machine-readable and commonly used format.
-
-The right to withdraw consent
-You have the right to withdraw your consent at any time.
-
-Service Providers
-Apple
-Apple might collect data while you are using Animbrush on your Apple device. You can find more details on that in their Privacy Policy.
-
-GitHub
-Animbrush Discussions, which is the public forum for user feedback and discussions, is hosted on GitHub. Please refer to GitHub's Privacy Policy if you wish to participate in that forum.
-
-Links to Other Sites
-Animbrush may contain links to the official Animbrush Website. If you click on any of these links, you will be redirected to the Website.
-
-The Website may also contain links that redirect to sites that are not under the animbrush.com domain. We do not take responsibility for the data processing and collection practices of such third-party websites. Please refer to the privacy policies of those third-party websites for more information.
-
-Changes to this Privacy Policy
-We may update this Privacy Policy from time to time. We will notify you of any changes by updating the "Last Updated" date at the top of this Privacy Policy.
-
-You should periodically check for changes to this Privacy Policy.
-
-Contact Us
-If you have any questions about this Privacy Policy, please contact us.
-
-By email: support@animbrush.com
+        <h2>Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy, please contact us.</p>
+        <p class="contact-email">By email: <a href="mailto:support@animbrush.com">support@animbrush.com</a></p>
+    </div>
+</body>
+</html>
