@@ -1,333 +1,212 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Animbrush · Privacy Policy</title>
-  <style>
-    /* Minimal, clean, readability-focused */
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Animbrush Privacy Policy</title>
+<meta name="description" content="How the Animbrush app and animbrush.com handle your data: no accounts, artwork stays on your device, optional analytics, no ads, no sale of data.">
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1d1d1f;
+    --muted: #5f6368;
+    --accent: #3b5bdb;
+    --border: #e3e5e8;
+    --soft: #f6f7f9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #16171a;
+      --fg: #ececee;
+      --muted: #a0a4ab;
+      --accent: #8da2fb;
+      --border: #2e3036;
+      --soft: #1e2024;
     }
-
-    body {
-      background-color: #f8fafc;
-      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-      line-height: 1.65;
-      color: #1e293b;
-      padding: 2rem 1.5rem;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-
-    .policy-container {
-      max-width: 900px;
-      width: 100%;
-      background-color: #ffffff;
-      padding: 2.5rem 2.8rem;
-      border-radius: 28px;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03), 0 1px 3px rgba(0, 0, 0, 0.05);
-      border: 1px solid #e9eef3;
-    }
-
-    @media (max-width: 600px) {
-      body {
-        padding: 1rem 0.75rem;
-      }
-      .policy-container {
-        padding: 1.8rem 1.5rem;
-        border-radius: 20px;
-      }
-    }
-
-    /* Typography */
-    h1 {
-      font-size: 2.2rem;
-      font-weight: 700;
-      letter-spacing: -0.01em;
-      color: #0b1b2f;
-      margin-bottom: 0.3rem;
-      line-height: 1.2;
-    }
-
-    .last-updated {
-      font-size: 0.95rem;
-      color: #64748b;
-      margin-bottom: 2rem;
-      font-weight: 400;
-      border-bottom: 1px solid #e2e8f0;
-      padding-bottom: 1rem;
-    }
-
-    h2 {
-      font-size: 1.6rem;
-      font-weight: 600;
-      letter-spacing: -0.02em;
-      color: #0f1e36;
-      margin: 2rem 0 1rem 0;
-      line-height: 1.3;
-      border-bottom: 1px solid #eef2f6;
-      padding-bottom: 0.4rem;
-    }
-
-    h3 {
-      font-size: 1.3rem;
-      font-weight: 600;
-      color: #1e3a5f;
-      margin: 1.8rem 0 0.8rem 0;
-    }
-
-    h4 {
-      font-size: 1.1rem;
-      font-weight: 600;
-      color: #1e3a5f;
-      margin: 1.5rem 0 0.5rem 0;
-    }
-
-    p {
-      margin-bottom: 1rem;
-      font-size: 1rem;
-      color: #1e293b;
-    }
-
-    ul, ol {
-      margin: 0.8rem 0 1.2rem 1.8rem;
-    }
-
-    li {
-      margin-bottom: 0.45rem;
-    }
-
-    a {
-      color: #0f6ab4;
-      text-decoration: none;
-      word-break: break-word;
-      border-bottom: 1px dotted #b9d1e9;
-      transition: border-color 0.15s, color 0.15s;
-    }
-
-    a:hover {
-      color: #094a80;
-      border-bottom: 1px solid #094a80;
-    }
-
-    /* definition style block */
-    .definition-list {
-      margin: 1.5rem 0 1.8rem 0;
-      background: #f9fcff;
-      border-left: 4px solid #aac8e4;
-      padding: 1rem 1.5rem;
-      border-radius: 0 12px 12px 0;
-    }
-
-    .definition-list p {
-      margin-bottom: 0.6rem;
-    }
-
-    .definition-list strong {
-      color: #0b2b4a;
-    }
-
-    .definition-list p:last-child {
-      margin-bottom: 0;
-    }
-
-    /* contact highlight */
-    .contact-highlight {
-      background: #f1f6fd;
-      padding: 1.2rem 1.8rem;
-      border-radius: 18px;
-      margin: 2rem 0 0.5rem;
-      border: 1px solid #dee9f2;
-    }
-
-    .contact-highlight p {
-      margin-bottom: 0.5rem;
-    }
-
-    .contact-highlight strong {
-      font-size: 1.1rem;
-    }
-
-    /* subtle separators for service providers */
-    .service-provider {
-      margin-bottom: 1.8rem;
-    }
-
-    hr {
-      border: 0;
-      border-top: 1px solid #e2e8f0;
-      margin: 2rem 0 1rem;
-    }
-
-    .small-note {
-      font-size: 0.9rem;
-      color: #526b81;
-      background: #fafdff;
-      padding: 0.5rem 1rem;
-      border-radius: 10px;
-    }
-
-    /* code-like link blocks */
-    .url-block {
-      display: block;
-      background: #f5f9ff;
-      padding: 0.35rem 0.8rem;
-      border-radius: 40px;
-      font-size: 0.9rem;
-      margin: 0.5rem 0 0.8rem;
-      word-break: break-all;
-      border: 1px solid #e0ebf5;
-      color: #1e4c7a;
-    }
-
-    /* remove bottom margin from last paragraphs */
-    .policy-container > *:last-child {
-      margin-bottom: 0;
-    }
-
-    /* small tweaks for lists inside paragraphs */
-    .inline-list {
-      display: inline;
-      margin: 0;
-      padding: 0;
-    }
-  </style>
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 20px 80px;
+  }
+  h1 { font-size: 2.1rem; line-height: 1.2; margin: 0 0 6px; }
+  h2 { font-size: 1.35rem; line-height: 1.3; margin: 2.4rem 0 0.6rem; padding-top: 0.4rem; border-top: 1px solid var(--border); }
+  p { margin: 0.7rem 0; }
+  ul { padding-left: 1.3rem; margin: 0.7rem 0; }
+  li { margin: 0.4rem 0; }
+  a { color: var(--accent); }
+  .updated { color: var(--muted); margin: 0 0 1.5rem; }
+  .summary {
+    background: var(--soft);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 4px 20px 8px;
+    margin: 1.2rem 0;
+  }
+  .table-wrap { overflow-x: auto; margin: 1rem 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border: 1px solid var(--border); }
+  th { background: var(--soft); font-weight: 600; }
+  .placeholder { background: #fff3bf; color: #5c4a00; padding: 0 3px; border-radius: 3px; }
+  @media (prefers-color-scheme: dark) { .placeholder { background: #4a3f00; color: #ffe680; } }
+  nav.toc { margin: 1.2rem 0 0; font-size: 0.95rem; }
+  nav.toc ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 16px; }
+  nav.toc li { margin: 0; }
+  footer { margin-top: 3rem; color: var(--muted); font-size: 0.9rem; }
+</style>
 </head>
 <body>
-  <main class="policy-container">
-    <h1>Privacy Policy</h1>
-    <div class="last-updated">Last Updated: 29 November 2026</div> 
-    
-    <p>This Privacy Policy aims to help you understand what personal information Animbrush uses in order to provide its functionality, what information may be collected, how that information is used, and how you can exercise your data protection rights.</p>
+<main>
 
-    <!-- Definitions -->
-    <h2>Definitions</h2>
-    <div class="definition-list">
-      <p><strong>Animbrush</strong><br>The "Animbrush" App, which this Privacy Policy applies to.</p>
-      <p><strong>Website</strong><br>The animbrush.com website and all pages under the animbrush.com domain.</p>
-      <p><strong>Personal Data</strong><br>Personal Data means data about a living individual who can be identified from those data (or from those and other information either in our possession or likely to come into our possession). This can for example be a name or an e-mail address or IP address.</p>
-      <p><strong>Device</strong><br>The hardware you have installed Animbrush onto (i.e. your iPhone).</p>
-    </div>
+<h1>Animbrush Privacy Policy</h1>
+<p class="updated">Last updated: November 30, 2026</p>
 
-    <!-- Data Collection and Use -->
-    <h2>Data Collection and Use</h2>
+<nav class="toc" aria-label="Contents">
+  <ul>
+    <li><a href="#overview">Overview</a></li>
+    <li><a href="#collected">Information the app collects</a></li>
+    <li><a href="#choice">Your analytics choice</a></li>
+    <li><a href="#no-sale">No tracking, ads or sale of data</a></li>
+    <li><a href="#other-channels">Website, support and beta</a></li>
+    <li><a href="#providers">Service providers</a></li>
+    <li><a href="#retention">Retention and deletion</a></li>
+    <li><a href="#legal-bases">Legal bases and transfers</a></li>
+    <li><a href="#rights">Your rights</a></li>
+    <li><a href="#children">Children</a></li>
+    <li><a href="#contact">Security, changes and contact</a></li>
+  </ul>
+</nav>
 
-    <h3>App Usage and Analytics</h3>
-    <p>Animbrush uses Google Firebase Analytics to collect and process certain usage and analytics data from your use of the App. We use this data to understand how users interact with Animbrush, monitor app performance, identify and fix issues, improve the App's functionality, stability, user experience and overall quality, and guide the development of new features.</p>
-    <p>The data collected may include app usage information, interactions with the App, app launches, session statistics, technical information about your Device, operating system and app version, diagnostic information, and other analytics data. Google Firebase Analytics may also collect certain identifiers, such as an app-instance identifier, which is used to distinguish individual installations of the App for analytics purposes.</p>
-    <p>Analytics data is collected and processed through Google Firebase Analytics, a service provided by Google. Certain data may be automatically collected by Firebase Analytics when you use Animbrush, depending on the configuration of the service.</p>
-    <p>We do not use Google Firebase Analytics to collect your name or e-mail address for analytics purposes.</p>
-    <p>The processing of analytics data is based on our legitimate interest under Art. 6(1)(f) GDPR in understanding how the App is used, identifying technical issues and improving its functionality, stability and overall quality, provided that such processing does not override your rights and freedoms. Where consent is required under applicable data protection or electronic privacy laws, analytics data will be collected only after you have provided your consent.</p>
-    <p>For more information about Google Firebase Analytics and how Google processes data, please refer to Google's Privacy Policy:</p>
-    <span class="url-block">https://policies.google.com/privacy</span>
+<section id="overview">
+<h2>Overview</h2>
+<p>Animbrush is a drawing app that works without an account, and your artwork stays on your device. This policy explains the limited data that the Animbrush app, the animbrush.com website, and our support and beta-testing channels handle, and the choices you have.</p>
+<div class="summary">
+<p>In short:</p>
+<ul>
+  <li><strong>No accounts.</strong> You can use the whole app without signing in or giving us personal details.</li>
+  <li><strong>Your artwork stays on your device.</strong> Animbrush has no backend server, no cloud upload and no iCloud sync. We never receive your drawings.</li>
+  <li><strong>Optional usage analytics.</strong> The app sends anonymous usage and diagnostic data through Google Firebase Analytics so we can improve it. You can turn this off at any time in Info / Settings.</li>
+  <li><strong>No ads, no tracking, no sale of data.</strong> We show no advertising, do not track you across other companies' apps or websites, and do not sell or share personal information.</li>
+</ul>
+</div>
+</section>
 
-    <h3>Website Usage</h3>
-    <p>We do not collect, process or share any Personal Data from your usage of the Website ourselves, other than the necessary data that is processed by our web hosting and e-mail hosting providers in order to ensure the availability, security and functionality of the Website. You can find more information on this under the "Hosting" section of this policy.</p>
+<section id="collected">
+<h2>Information the app collects</h2>
+<p>The only data the app sends from your device is usage and diagnostic data, collected through Google Firebase Analytics. This includes:</p>
+<ul>
+  <li>how the app is used (for example, which features are opened and session statistics);</li>
+  <li>device and operating system information, and the app version;</li>
+  <li>diagnostic information such as crashes and performance;</li>
+  <li>a randomly generated app-instance identifier that Firebase assigns to this installation of the app.</li>
+</ul>
+<p>We use this data only to understand how Animbrush is used, fix problems and improve the app. We do not use Firebase Analytics to collect your name or email address, and the data is not linked to your identity.</p>
+<p><strong>What we do not collect.</strong> We do not collect your artwork or drawing files, your name, email address or other contact details through the app, your location, your contacts or photos, or the Advertising Identifier (IDFA). The app has no accounts, so there is no profile to build.</p>
+</section>
 
-    <h3>Request by e-mail</h3>
-    <p>If you contact us by e-mail (support@animbrush.com), your request and any personal data you have chosen to include in your request will be stored and processed by us for the purpose of processing your request.</p>
-    <p>The data is processed on the basis of Art. 6(1)(f) GDPR on the basis of our legitimate interest in the effective handling of inquiries submitted to us. Your e-mail address is for example used in order to contact you for potential follow-up questions regarding a technical issue that you have encountered in Animbrush or in order to notify you of the addition of features that you had previously requested via e-mail. The data will not be used to contact you for reasons that are unrelated to your inquiries.</p>
-    <p>The data you send us is not passed on without your consent, except where disclosure is necessary to provide our services, comply with legal obligations or otherwise permitted by applicable law.</p>
-    <p>The data is stored until you request us to delete it or until the purpose for the data storage lapses. That applies unless we have other legally permissible reasons for storing your Personal Data such as statutory retention periods, in which case the deletion of your data will take place once such retention periods have expired.</p>
+<section id="choice">
+<h2>Your analytics choice</h2>
+<p>You control analytics. Analytics is on by default, and you can turn it off or back on at any time with the analytics toggle on the Info / Settings screen of the app.</p>
+<p>When you turn analytics off, the app stops sending usage and diagnostic data to Firebase, and every feature keeps working exactly as before. Turning it off stops future collection; to have previously collected data deleted, see <a href="#retention">Retention and deletion</a> below.</p>
+</section>
 
-    <h3>Beta Testing</h3>
-    <p>If you submit the Animbrush Beta testing form, the data you provide in the form will be stored and processed by us for the purpose of selecting beta testers and sending out beta test invites. The data is processed on the basis of Art. 6(1)(f) GDPR on the basis of our legitimate interest in selecting beta testers for Animbrush.</p>
-    <p>The data will not be used for any other purposes.</p>
-    <p>The data is stored until you request us to delete it or until the purpose for the data storage lapses, unless we are legally required to retain it for a longer period.</p>
-    <p>If you are selected as a beta tester, the name and e-mail address you provided in the form will be shared with Apple Inc. in order to send you a beta test invite via TestFlight. Please refer to Apple's privacy policy and TestFlight information for all the information on how Apple processes your data when you perform beta testing via TestFlight.</p>
-    <p>Please note that submitting the beta testing form and participating in beta testing is voluntary and fully optional.</p>
+<section id="no-sale">
+<h2>No tracking, no ads, no sale of data</h2>
+<p>We do not sell or share your personal information, and analytics data is never used for that purpose. Animbrush contains no advertising, and we do not use analytics data for advertising, marketing or profiling.</p>
+<p>We do not track you across apps or websites owned by other companies, so the app does not use Apple's App Tracking Transparency prompt. Google processes analytics data on our behalf as our service provider, to provide analytics to us. We use the data for no other purpose without asking you first.</p>
+</section>
 
-    <!-- Hosting -->
-    <h2>Hosting</h2>
-    <h3>GitHub</h3>
-    <p>We host our Website with GitHub on the basis of Art. 6(1)(f) GDPR. We have a legitimate interest in the reliability, availability and security of our Website.</p>
-    <p>The provider is GitHub, Inc. 88 Colin P. Kelly Jr. St. San Francisco, CA 94107, United States (in the following referred to as GitHub).</p>
-    <p>For details regarding GitHub's privacy policy, please refer to the following link:</p>
-    <span class="url-block">https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement</span>
-    <p>You can find the data processing agreement (DPA) that we have concluded with GitHub here:</p>
-    <span class="url-block">https://github.com/customer-terms/github-data-protection-agreement</span>
-    <p>This contract governs the processing of Personal Data of visitors to our Website in accordance with applicable data protection laws.</p>
+<section id="other-channels">
+<h2>Website, support emails and beta testing</h2>
+<p>These channels sit outside the app and are the only places where we may receive personal details from you.</p>
+<p><strong>Website.</strong> animbrush.com collects no personal data from visitors beyond what its hosting provider processes to keep the site available and secure, such as IP addresses in server logs.</p>
+<p><strong>Support emails.</strong> If you write to <a href="mailto:support@animbrush.com">support@animbrush.com</a>, we process your email address, name (if you give it) and message to answer your request. We use it for nothing else.</p>
+<p><strong>Beta testing.</strong> The beta application form asks for your name and email address so we can choose testers. If you are selected, we share these details with Apple to send you a TestFlight invitation. Applying is voluntary, and you can ask us to delete your application at any time.</p>
+<p><strong>Public forum.</strong> Our community forum runs on GitHub Discussions. Anything you post there is public and handled under GitHub's own privacy statement, so avoid posting personal information you do not want others to see.</p>
+</section>
 
-    <h3>Google Workspace</h3>
-    <p>We use Google Workspace as the e-mail hosting service for the support@animbrush.com e-mail address and other e-mail addresses of the animbrush.com domain on the basis of Art. 6(1)(f) GDPR. We have a legitimate interest in the reliability and availability of our contact e-mail address and the security of all data shared via this address.</p>
-    <p>Google Services such as Google Forms and Google Drive are used as part of Google Workspace to process and store the beta testing applications that are submitted via the Animbrush Beta testing form.</p>
-    <p>The provider is Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland (in the following referred to as Google Workspace).</p>
-    <p>For details regarding the privacy policy of Google Workspace, please refer to the following link:</p>
-    <span class="url-block">https://policies.google.com/privacy</span>
-    <p>You can find the data processing agreement (DPA) that we have concluded with Google Workspace here:</p>
-    <span class="url-block">https://cloud.google.com/terms/data-processing-addendum/</span>
-    <p>This contract governs the processing of Personal Data in connection with our use of Google Workspace in accordance with applicable data protection laws.</p>
+<section id="providers">
+<h2>Service providers and third parties</h2>
+<p>We rely on a small number of providers, and each receives only the data it needs for its role:</p>
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr><th>Provider</th><th>Role</th><th>Data involved</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Google (Firebase Analytics)</td><td>App usage and diagnostic analytics</td><td>Usage data, device and OS information, app-instance identifier</td></tr>
+    <tr><td>Google (Workspace)</td><td>Support email and storage of beta applications</td><td>Name and email address you send us</td></tr>
+    <tr><td>GitHub</td><td>Hosts animbrush.com and the public Discussions forum</td><td>Website access data; anything you post publicly</td></tr>
+    <tr><td>Apple</td><td>App Store, TestFlight and your device's operating system</td><td>Beta testers' name and email address; data Apple collects under its own policies</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Each provider is bound by its own terms to protect your data to the same or an equal standard as this policy describes. Google processes data only to deliver its services to us. Apple and GitHub also act as independent controllers of the data they collect, under their own privacy policies.</p>
+</section>
 
-    <!-- Transfer of Data -->
-    <h2>Transfer of Data</h2>
-    <p>Animbrush may transfer certain usage and analytics data from your Device to Google in order to provide Google Firebase Analytics and enable us to analyze and improve the App. Google may process this data on servers located in countries other than the country in which you reside, including countries outside the European Economic Area (EEA).</p>
-    <p>Where Personal Data is transferred outside the EEA, such transfers are carried out in accordance with applicable data protection laws and, where required, subject to appropriate safeguards such as an adequacy decision or standard contractual clauses.</p>
-    <p>Animbrush does not otherwise transfer Personal Data from the Device to any other location, except as described in this Privacy Policy.</p>
+<section id="retention">
+<h2>Retention and deletion</h2>
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr><th>Data</th><th>How long we keep it</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Analytics data in Firebase</td><td><span class="placeholder">[14 months]</span> after collection, then deleted automatically</td></tr>
+    <tr><td>Support emails</td><td><span class="placeholder">[12 months]</span> after the last message, unless the law requires longer</td></tr>
+    <tr><td>Beta applications</td><td>Until the beta ends or you ask us to delete them; selected testers' details are deleted when they leave the beta</td></tr>
+    <tr><td>Artwork and drawings</td><td>Never reach us; they exist only on your device</td></tr>
+  </tbody>
+</table>
+</div>
+<p>You can withdraw consent to analytics at any time with the toggle in Info / Settings. To have previously collected analytics data deleted, email <a href="mailto:support@animbrush.com">support@animbrush.com</a> and include the app-instance identifier shown in Info / Settings <span class="placeholder">[if the app displays one]</span>. We cannot find or delete analytics data without it, because the data is not linked to your identity. Because the app has no accounts, there is no account to delete; deleting the app removes all of your artwork and settings from your device.</p>
+<p>To have emails or beta details deleted, write to the same address. We respond to all requests within 30 days.</p>
+</section>
 
-    <!-- Security of Data -->
-    <h2>Security of Data</h2>
-    <p>The security of your data is very important to us. We strive to minimize the data processed in connection with Animbrush and use analytics data collected through Google Firebase Analytics only for purposes such as understanding app usage, monitoring app performance, identifying issues, and improving the App's functionality, stability, user experience and overall quality.</p>
-    <p>We do not use analytics data collected through Animbrush to directly identify you by name or e-mail address.</p>
-    <p>Personal Data collected (e.g. through inquiries you send us via our contact e-mail address) is treated as confidential information and processed in accordance with applicable data protection laws, including the General Data Protection Regulation (GDPR), as mentioned above (see "Request by e-mail" section).</p>
+<section id="legal-bases">
+<h2>Legal bases and international transfers</h2>
+<p>If you are in the European Economic Area, the United Kingdom or Switzerland, we process data on these bases under the GDPR:</p>
+<ul>
+  <li><strong>Consent</strong> (Art. 6(1)(a)) for app analytics, which is on by default and which you can withdraw at any time with the toggle in Info / Settings. Withdrawing does not affect processing that took place before.</li>
+  <li><strong>Contract and legitimate interests</strong> (Art. 6(1)(b) and (f)) for answering support emails and running the beta program, and for keeping the website secure.</li>
+</ul>
+<p>Analytics data may be processed on Google servers outside your country, including in the United States. Where the law requires it, these transfers rely on safeguards such as the European Commission's Standard Contractual Clauses or an adequacy decision.</p>
+</section>
 
-    <!-- GDPR rights -->
-    <h2>Your Data Protection Rights Under General Data Protection Regulation (GDPR)</h2>
-    <p>If you are a resident of the European Economic Area (EEA), you have certain data protection rights. If you want to be informed about, correct, amend, delete or limit the use of your Personal Data, please contact us.</p>
-    <p>In certain circumstances, you have the following data protection rights:</p>
-    <ul>
-      <li><strong>The right to access.</strong> You have the right to request access to the Personal Data we process about you.</li>
-      <li><strong>The right to rectification.</strong> You have the right to have your information rectified if that information is inaccurate or incomplete.</li>
-      <li><strong>The right to erasure.</strong> You have the right to request the deletion of your Personal Data, subject to applicable legal exceptions.</li>
-      <li><strong>The right to object.</strong> You have the right to object to the processing of your Personal Data where applicable under the GDPR.</li>
-      <li><strong>The right of restriction.</strong> You have the right to request that the processing of your Personal Data is restricted in certain circumstances.</li>
-      <li><strong>The right to data portability.</strong> Where applicable, you have the right to be provided with a copy of Personal Data you have provided to us in a structured, machine-readable and commonly used format.</li>
-      <li><strong>The right to withdraw consent.</strong> Where processing is based on consent, you have the right to withdraw your consent at any time. The withdrawal of consent does not affect the lawfulness of processing carried out before the withdrawal.</li>
-      <li><strong>The right to lodge a complaint.</strong> You have the right to lodge a complaint with your competent data protection supervisory authority.</li>
-    </ul>
-    <p>If you wish to exercise any of these rights, please contact us at support@animbrush.com.</p>
+<section id="rights">
+<h2>Your rights</h2>
+<p>Everyone can switch analytics off in Info / Settings and email <a href="mailto:support@animbrush.com">support@animbrush.com</a> to ask about their data. Depending on where you live, you also have the following rights.</p>
+<p><strong>EEA, UK and Switzerland (GDPR).</strong> You can ask us to give you access to your data, correct it, erase it, restrict or object to its processing, or send it to you in a portable format. You can withdraw consent at any time, and you can complain to your local data protection authority.</p>
+<p><strong>California and other US states.</strong> Under laws such as the California Consumer Privacy Act, and similar laws in states like Virginia, Colorado and Texas, you may have the right to know what personal information we collect, to have it deleted or corrected, and to opt out of its sale, sharing or use for targeted advertising. We do none of these: we do not sell or share personal information, and we do not use it for targeted advertising. We will not treat you differently for exercising your rights.</p>
+<p><strong>Do Not Track.</strong> The app and website do not track you across other companies' websites or apps, so they do not change their behaviour when your device sends a Do Not Track or Global Privacy Control signal.</p>
+<p>To use any of these rights, email <a href="mailto:support@animbrush.com">support@animbrush.com</a>. We may need to verify your identity, and we respond within 30 days.</p>
+</section>
 
-    <!-- Service Providers -->
-    <h2>Service Providers</h2>
-    <div class="service-provider">
-      <h3>Apple</h3>
-      <p>Apple might collect data while you are using Animbrush on your Apple device. You can find more details on that in Apple's Privacy Policy.</p>
-    </div>
-    <div class="service-provider">
-      <h3>Google Firebase Analytics</h3>
-      <p>Animbrush uses Google Firebase Analytics, a service provided by Google, to collect and process analytics and usage data in order to understand app usage, monitor performance, identify issues and improve the App's functionality, stability, user experience and overall quality.</p>
-      <p>Firebase Analytics may automatically collect usage events, app-instance identifiers, device and technical information, and other analytics data depending on the service configuration.</p>
-      <p>Firebase Analytics is provided by Google. For details regarding Google's data processing practices, please refer to Google's Privacy Policy:</p>
-      <span class="url-block">https://policies.google.com/privacy</span>
-      <p>You can find more information about Google Firebase Analytics and its data collection practices here:</p>
-      <span class="url-block">https://support.google.com/firebase/answer/6318039</span>
-    </div>
-    <div class="service-provider">
-      <h3>GitHub</h3>
-      <p>Animbrush Discussions, which is the public forum for user feedback and discussions, is hosted on GitHub. Please refer to GitHub's Privacy Policy if you wish to participate in that forum.</p>
-    </div>
+<section id="children">
+<h2>Children's privacy</h2>
+<p>Animbrush is not directed to children under 13 (or under 16 where local law sets a higher age), and we do not knowingly collect personal information from them. The app has no accounts and asks for no personal details. If you believe a child has sent us personal information, such as in an email, write to <a href="mailto:support@animbrush.com">support@animbrush.com</a> and we will delete it. Parents and guardians can also switch analytics off for a child in Info / Settings.</p>
+</section>
 
-    <!-- Links to Other Sites -->
-    <h2>Links to Other Sites</h2>
-    <p>Animbrush may contain links to the official Animbrush Website. If you click on any of these links, you will be redirected to the Website.</p>
-    <p>The Website may also contain links that redirect to sites that are not under the animbrush.com domain. We do not take responsibility for the data processing and collection practices of such third-party websites. Please refer to the privacy policies of those third-party websites for more information.</p>
+<section id="contact">
+<h2>Security, links, changes and contact</h2>
+<p><strong>Security.</strong> Because your artwork never leaves your device, it is protected by your device's own security. Analytics data is sent to Google over encrypted connections, and the email and beta data we hold sits in access-controlled Google Workspace accounts.</p>
+<p><strong>Third-party links.</strong> Our website and app may link to external sites, such as GitHub. We are not responsible for their privacy practices.</p>
+<p><strong>Changes.</strong> If we change this policy, we will update the "Last updated" date at the top. If a change affects how we collect or use data in the app, we will ask for your consent again where the law requires it.</p>
+<p><strong>Contact.</strong> Animbrush, <span class="placeholder">[legal name of the developer or company]</span>. Email: <a href="mailto:support@animbrush.com">support@animbrush.com</a>.</p>
+</section>
 
-    <!-- Changes -->
-    <h2>Changes to this Privacy Policy</h2>
-    <p>We may update this Privacy Policy from time to time. We will notify you of any changes by updating the "Last Updated" date at the top of this Privacy Policy.</p>
-    <p>You should periodically check for changes to this Privacy Policy.</p>
+<footer>
+  <p>&copy; Animbrush. All rights reserved.</p>
+</footer>
 
-    <!-- Contact -->
-    <h2>Contact Us</h2>
-    <p>If you have any questions about this Privacy Policy, please contact us.</p>
-    <div class="contact-highlight">
-      <p><strong>By email:</strong> <a href="mailto:support@animbrush.com">support@animbrush.com</a></p>
-    </div>
-
-    <!-- subtle extra spacing, content ends -->
-  </main>
+</main>
 </body>
 </html>
