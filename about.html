@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animbrush · Legal Notice</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f6f8fa;
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 2rem 1rem;
+            line-height: 1.5;
+            color: #1e293b;
+        }
+
+        .legal-card {
+            max-width: 800px;
+            width: 100%;
+            background: #ffffff;
+            border-radius: 24px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06), 0 4px 12px rgba(0, 0, 0, 0.03);
+            padding: 2.5rem 2.5rem;
+            border: 1px solid #e9edf2;
+            transition: box-shadow 0.2s ease;
+        }
+
+        .legal-card:hover {
+            box-shadow: 0 20px 35px rgba(0, 0, 0, 0.08), 0 6px 14px rgba(0, 0, 0, 0.02);
+        }
+
+        h1 {
+            font-size: 1.9rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            margin-bottom: 0.25rem;
+            color: #0b1c2f;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .subhead {
+            font-size: 1.1rem;
+            color: #5b6f87;
+            margin-bottom: 2rem;
+            padding-bottom: 1.25rem;
+            border-bottom: 1px solid #dfe6ed;
+            font-weight: 400;
+        }
+
+        .section {
+            margin-bottom: 2rem;
+        }
+
+        .section-title {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            font-weight: 600;
+            color: #5b6f87;
+            margin-bottom: 0.75rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .section-title::before {
+            content: '';
+            display: inline-block;
+            width: 4px;
+            height: 16px;
+            background: #3b7cff;
+            border-radius: 4px;
+        }
+
+        .address-block,
+        .contact-block {
+            background: #f9fcff;
+            border-radius: 16px;
+            padding: 1.25rem 1.5rem;
+            border: 1px solid #e2eaf2;
+            transition: background 0.15s;
+        }
+
+        .address-block:hover,
+        .contact-block:hover {
+            background: #f4f9ff;
+            border-color: #cbdae8;
+        }
+
+        .address-name {
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: #0b1c2f;
+            margin-bottom: 0.25rem;
+        }
+
+        .address-line {
+            color: #2c3e54;
+            font-size: 1rem;
+        }
+
+        .contact-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.15rem;
+            font-weight: 500;
+            color: #1a5cff;
+            text-decoration: none;
+            word-break: break-word;
+            border-radius: 40px;
+            transition: background 0.2s, color 0.2s;
+            padding: 0.2rem 0.4rem;
+            margin-left: -0.4rem;
+        }
+
+        .contact-link:hover {
+            background: #e3efff;
+            color: #0a3cb0;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        .contact-link:focus-visible {
+            outline: 2px solid #1a5cff;
+            outline-offset: 2px;
+            border-radius: 8px;
+        }
+
+        .meta-note {
+            margin-top: 2rem;
+            font-size: 0.85rem;
+            color: #7e8f9f;
+            text-align: center;
+            border-top: 1px dashed #d6e1ea;
+            padding-top: 1.5rem;
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .dot-sep {
+            color: #b6c8da;
+            font-weight: 400;
+            margin: 0 6px;
+        }
+
+        a:focus-visible {
+            outline: 2px solid #1a5cff;
+            outline-offset: 2px;
+        }
+
+        @media (max-width: 480px) {
+            .legal-card {
+                padding: 1.75rem 1.25rem;
+                border-radius: 20px;
+            }
+
+            h1 {
+                font-size: 1.6rem;
+            }
+
+            .subhead {
+                font-size: 1rem;
+                margin-bottom: 1.75rem;
+                padding-bottom: 1rem;
+            }
+
+            .address-block,
+            .contact-block {
+                padding: 1rem 1.15rem;
+            }
+
+            .contact-link {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="legal-card">
+        <h1>Legal Notice</h1>
+        <div class="subhead">
+            Applies to <strong>Animbrush</strong> app and <strong>animbrush.com</strong>
+        </div>
+
+        <div class="section">
+            <div class="address-block">
+                <div class="address-name">Oleksandr Ovechko</div>
+                <div class="address-line">O. Polia avenue 59</div>
+                <div class="address-line">49101, Dnipro</div>
+                <div class="address-line">Ukraine</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">✉️ Contact</div>
+            <div class="contact-block">
+                <a href="mailto:support@animbrush.com" class="contact-link">
+                    support@animbrush.com
+                </a>
+            </div>
+        </div>
+
+        <div class="meta-note">
+            <span>📍 Dnipro, Ukraine</span>
+            <span class="dot-sep">•</span>
+            <span>Animbrush</span>
+        </div>
+    </main>
+</body>
+</html>
