@@ -138,6 +138,117 @@
       box-shadow: 0 8px 18px -4px rgba(37, 99, 235, 0.4);
     }
 
+    /* ============ TUTORIAL TILES ============ */
+    .tutorials { margin-top: 3.5rem; }
+
+    .tutorials > h2 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: #0f172a;
+      margin-bottom: 0.35rem;
+    }
+
+    .tutorials > p {
+      color: #475569;
+      margin-bottom: 1.75rem;
+    }
+
+
+    .tiles {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 1.4rem;
+    }
+
+    .tile {
+      display: flex;
+      flex-direction: column;
+      background: #ffffff;
+      border-radius: 1.1rem;
+      overflow: hidden;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: 0 4px 12px -4px rgba(0, 0, 0, 0.08), 0 2px 4px -2px rgba(0, 0, 0, 0.04);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .tile:hover,
+    .tile:focus-visible {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 28px -10px rgba(0, 0, 0, 0.16), 0 8px 12px -6px rgba(0, 0, 0, 0.06);
+      outline: none;
+    }
+
+    .tile:focus-visible {
+      box-shadow: 0 0 0 3px #bfdbfe, 0 18px 28px -10px rgba(0, 0, 0, 0.16);
+    }
+
+    .thumb {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background: #e2e8f0;
+      overflow: hidden;
+    }
+
+    .thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .tile:hover .thumb img { transform: scale(1.04); }
+
+    .play {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(15, 23, 42, 0);
+      transition: background 0.18s ease;
+      pointer-events: none;
+    }
+
+    .tile:hover .play { background: rgba(15, 23, 42, 0.25); }
+
+    .play svg {
+      width: 48px;
+      height: 48px;
+      opacity: 0;
+      transform: scale(0.85);
+      transition: opacity 0.18s ease, transform 0.18s ease;
+      filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.4));
+    }
+
+    .tile:hover .play svg { opacity: 1; transform: scale(1); }
+
+    .info {
+      padding: 0.95rem 1.05rem 1.2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+    }
+
+    .info h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #0f172a;
+      line-height: 1.3;
+    }
+
+    .info p {
+      font-size: 0.875rem;
+      color: #475569;
+      line-height: 1.45;
+    }
+
+
+
+
     /* small screens */
     @media (max-width: 550px) {
       .content {
@@ -152,6 +263,11 @@
       .image-container {
         aspect-ratio: 16 / 9;
       }
+
+
+      .tutorials { margin-top: 2.5rem; }
+      .tutorials > h1 { font-size: 1.6rem; }
+      .tiles { gap: 1rem; grid-template-columns: 1fr 1fr; }
     }
   </style>
 
@@ -179,7 +295,164 @@ Software for 2D animation and drawing / painting.
       </p>
 
       <span class="btn">Coming soon...</span>
+
+       <!-- ============ TUTORIAL TILES ============ -->
+      <section class="tutorials" aria-labelledby="tutorials-heading">
+        <h1 id="tutorials-heading">How to use tools</h1>
+        <p>Tap any item to watch the video.</p>
+
+        <div id="tiles" class="tiles"></div>
+      </section>
+
+
     </div>
   </div>
+
+
+
+  <script>
+    /* -------------------------------------------------------------
+       Data — mirrors the SpecialItem list from SpecialItem(.txt
+       Click target for each tile: /<fullVideoName>
+       Thumbnail: /res/imgs/<imageName>
+       ------------------------------------------------------------- */
+    const SPECIAL_ITEMS = [
+      {
+        imageName: "Tut.Pencil.Mini.mp4.png",
+        title: "Pencil, vector curves",
+        subtitle: "Draw curves without your finger obscuring the lines behind it, adjust dynamic width, warp/deform curves",
+        miniVideoName: "Tut.Pencil.Mini.mp4",
+        fullVideoName: "https://drive.google.com/file/d/1aPnfH7RiLjUcvKTgg2VvF-bx0Bt4Wj5U/view?usp=drive_link"
+      },
+      {
+        imageName: "Tut.Brush.Mini.mp4.png",
+        title: "Brushes",
+        subtitle: "Use the device's vertical tilt (angle) to control brush pressure and mixing intensity",
+        miniVideoName: "Tut.Brush.Mini.mp4",
+        fullVideoName: "https://drive.google.com/file/d/1UM8JRdIwCu9FNWJv6SFleVX_LJhsu0Os/view?usp=drive_link"
+      },
+      {
+        imageName: "Tut.CGrad.Mini.mp4.png",
+        title: "Curves to gradient",
+        subtitle: "Draw colored curves (in different colors) and interpolate them into a gradient",
+        miniVideoName: "Tut.CGrad.Mini.mp4",
+        fullVideoName: "https://drive.google.com/file/d/1IMNuRcNczZvugCQVpDJzktk_onMukXAq/view?usp=drive_link"
+      },
+      {
+        imageName: "Tut.3d.Mini.mp4.png",
+        title: "3d models",
+        subtitle: "Use them for references (drawing a human figure)",
+        miniVideoName: "Tut.3d.Mini.mp4",
+        fullVideoName: "https://drive.google.com/file/d/1Lu_nfJ9N6bJHdcZGqBbmx0XCr8JoT9MI/view?usp=drive_link"
+      },
+      {
+        imageName: "Tut.Knife.Mini.mp4.png",
+        title: "Knife Eraser 🔪",
+        subtitle: "Erase parts of a curve in just one move using the Knife Eraser",
+        miniVideoName: "Tut.Knife.Mini.mp4",
+        fullVideoName: "https://drive.google.com/file/d/18JRbk_8nx2jDT2LBwvpd8ateMg77qUDq/view?usp=drive_link"
+      },
+      {
+        imageName: "Tut.Interp.Mini.mp4.png",
+        title: "Interpolation",
+        subtitle: "Interpolate multiple curves to create animations",
+        miniVideoName: "Tut.Interp.Mini.mp4",
+        fullVideoName: "https://drive.google.com/file/d/1cl7V8gWtbxzCfVDa1uTXp3GVE0L3c040/view?usp=drive_link"
+      },
+      {
+        imageName: "Tut.Wi.Mini.mp4.png",
+        title: "Adjust Width",
+        subtitle: "Adjust vector curve width: wider or thinner",
+        miniVideoName: "Tut.Wi.Mini.mp4",
+        fullVideoName: "https://drive.google.com/file/d/1I9Srk5LJwjaYAq3viBU6Akp2_0BWiyAg/view?usp=drive_link"
+      },
+      {
+        imageName: "Tut.VGrad.Mini.mp4.png",
+        title: "Vector Gradient (Masked)",
+        subtitle: "Enable the mask option in the bottom bar to draw masked gradients",
+        miniVideoName: "Tut.VGrad.Mini.mp4",
+        fullVideoName: "https://drive.google.com/file/d/1H3CjPKB4t_gbb2DV53ZbDgehIdjNVtGz/view?usp=drive_link"
+      },
+      {
+        imageName: "Tut.VecFill.Mini.mp4.png",
+        title: "Vector Bucket Fill",
+        subtitle: "Vector shapes created with Vector Bucket Fill can be used as masks for gradients and brushes",
+        miniVideoName: "Tut.VecFill.Mini.mp4",
+        fullVideoName: "https://drive.google.com/file/d/1U_VUmA0L5CoTR4vRmFjTEx9LQ9p7cpNV/view?usp=drive_link"
+      },
+      {
+        imageName: "Tut.Hatch.Mini.mp4.png",
+        title: "Curves to hatching",
+        subtitle: "Interpolate multiple thin curves into hatching",
+        miniVideoName: "Tut.Hatch.Mini.mp4",
+        fullVideoName: "https://drive.google.com/file/d/1GwDA6ellGqX_pecN4o_cGwxs8f8tj0Bu/view?usp=drive_link"
+      },
+      {
+        imageName: "Tut.LinesFix.Mini.mp4.png",
+        title: "Fix rough lines",
+        subtitle: "Merge multiple rough vector lines into one smooth curve",
+        miniVideoName: "Tut.LinesFix.Mini.mp4",
+        fullVideoName: "https://drive.google.com/file/d/1ICPY6APtGvWS7VMd0cf6n0dxr6QJufVo/view?usp=drive_link"
+      },
+      {
+        imageName: "Tut.Liq.Mini.mp4.png",
+        title: "Liquify Tool",
+        subtitle: "Works with both vector lineart and raster objects",
+        miniVideoName: "Tut.Liq.Mini.mp4",
+        fullVideoName: "https://drive.google.com/file/d/1qAKr4PRVOheDM1tvVEfMMeQWYggdjzMU/view?usp=drive_link"
+      }
+    ];
+
+    /* -------------------------------------------------------------
+       Render tiles
+       ------------------------------------------------------------- */
+    const PLAY_ICON = `
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="11" fill="rgba(0,0,0,0.45)"/>
+        <path d="M10 8.5v7l6-3.5-6-3.5z" fill="#fff"/>
+      </svg>`;
+
+    const container = document.getElementById("tiles");
+    const frag = document.createDocumentFragment();
+
+    SPECIAL_ITEMS.forEach(item => {
+      const a = document.createElement("a");
+      a.className = "tile";
+      a.href = item.fullVideoName; // "/" + item.fullVideoName;
+      /* 2. open each video in a new browser tab */
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      a.setAttribute("aria-label", `${item.title} — ${item.subtitle} (opens in a new tab)`);
+
+      a.innerHTML = `
+        <div class="thumb">
+          <img
+            src="/res/imgs/${encodeURIComponent(item.imageName)}"
+            alt="${escapeHtml(item.title)}"
+            loading="lazy"
+            onerror="this.style.display='none'">
+          <span class="play">${PLAY_ICON}</span>
+        </div>
+        <div class="info">
+          <h3>${escapeHtml(item.title)}</h3>
+          <p>${escapeHtml(item.subtitle)}</p>
+        </div>
+      `;
+
+      frag.appendChild(a);
+    });
+
+    container.appendChild(frag);
+
+    /* tiny helper: prevent HTML injection in labels */
+    function escapeHtml(s) {
+      return String(s)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+  </script>
 </body>
 </html>
