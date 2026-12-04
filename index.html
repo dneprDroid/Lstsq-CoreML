@@ -247,6 +247,22 @@
     }
 
 
+    .appstore-btn {
+      display: inline-block;
+      line-height: 0;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+    .appstore-btn:hover {
+      opacity: 0.85;
+      transform: translateY(-1px);
+    }
+    .appstore-btn:active {
+      transform: translateY(0);
+    }
+    .appstore-btn svg {
+      width: 180px;
+      height: 60px;
+    }
 
 
     /* small screens */
@@ -290,13 +306,35 @@
       <p class="description">
         
         
-Software for 2D animation and drawing / painting. 
+Software for 2D animation and drawing / painting
         
       </p>
 
-      <span class="btn">Coming soon...</span>
-
-
+      <!-- <span class="btn">Coming soon...</span> -->
+    <a href="https://apps.apple.com/us/app/animbrush-2d-animation/id6841156629" 
+      target="_blank" 
+      rel="noopener"
+      class="appstore-btn"
+      aria-label="Download on the App Store">
+      <svg viewBox="0 0 120 42" xmlns="http://www.w3.org/2000/svg">
+        <!-- Background -->
+        <rect width="120" height="42" rx="7" fill="#000"/>
+        <rect x="0.5" y="0.5" width="119" height="41" rx="6.5" 
+              fill="none" stroke="#a6a6a6" stroke-width="1"/>
+        
+        <!-- Apple Logo -->
+        <path d="M24.77 20.34c-.02-2.03 1.66-3.01 1.73-3.06-.94-1.38-2.41-1.57-2.93-1.59-1.25-.13-2.44.73-3.07.73-.63 0-1.61-.71-2.65-.69-1.36.02-2.62.79-3.32 2.01-1.42 2.46-.36 6.1 1.02 8.1.68.98 1.48 2.08 2.54 2.04 1.02-.04 1.4-.66 2.63-.66 1.23 0 1.57.66 2.65.64 1.09-.02 1.79-1 2.46-1.98.78-1.13 1.1-2.23 1.12-2.29-.02-.01-2.15-.83-2.18-3.21zM22.75 14.28c.56-.68.94-1.62.84-2.56-.81.03-1.79.54-2.37 1.22-.52.6-.97 1.56-.85 2.48.9.07 1.82-.46 2.38-1.14z" fill="#fff"/>
+        
+        <!-- "Download on the" text -->
+        <text x="36" y="16" fill="#fff" font-family="-apple-system, Helvetica, Arial, sans-serif" 
+              font-size="8" letter-spacing="0.3">Download on the</text>
+        
+        <!-- "App Store" text -->
+        <text x="36" y="31" fill="#fff" font-family="-apple-system, Helvetica, Arial, sans-serif" 
+              font-size="14" font-weight="500" letter-spacing="-0.3">App Store</text>
+      </svg>
+    </a>
+    
 
 
       <!-- Interpolation block  -->
